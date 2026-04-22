@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Практична графіка PRO</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/logo.png">
+</head>
+
+<body>
+
+<h1 class="title">Моя практична робота PRO</h1>
+
+<div class="container">
+
+  <div class="card">
+    <h2>PNG логотип</h2>
+    <img src="images/logo.png" class="img">
+  </div>
+
+  <div class="card">
+    <h2>SVG файл</h2>
+    <img src="images/circle.svg" class="img spin">
+  </div>
+
+  <div class="card">
+    <h2>SVG inline</h2>
+    <svg width="200" height="200" id="mySvg">
+      <rect width="200" height="200" fill="green"/>
+    </svg>
+  </div>
+
+</div>
+
+<h2>📸 Фотоколаж</h2>
+<div class="gallery">
+  <img src="images/photo1.jpg" alt="photo1">
+  <img src="images/photo2.jpg" alt="photo2">
+  <img src="images/photo3.jpg" alt="photo3">
+</div>
+
+<h2>😂 Мем</h2>
+<img src="images/meme.png" class="meme">
+
+<button onclick="changeColor()">Змінити колір SVG</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
